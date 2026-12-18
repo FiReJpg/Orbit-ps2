@@ -1,0 +1,67 @@
+.shopping .background{opacity:.15;filter:blur(50px)}
+.shopping .shade{background:radial-gradient(ellipse at top right,#174a8066,transparent 63%),linear-gradient(180deg,#0b172a88,#050a14 97%)}
+.store{position:absolute;inset:14.8% var(--edge) 0;animation:slide .3s}
+.shop-main{height:100%;display:flex;flex-direction:column}
+.shopline,.shopfoot,.shop-search,.sourcebar,.transfer>div,.destination,.library-tag,.owned{display:flex;align-items:center}
+.shopline{gap:1.1em;justify-content:space-between;margin-bottom:1.2em}
+.shopline h1{font-size:2.05em;letter-spacing:-.035em;font-weight:400;margin-right:auto}
+.shop-search{background:#e8efff12;padding:0 1.2em;gap:.65em;min-width:0;width:min(28vw,23em);border-radius:2em;border:1px solid #ffffff38;color:#c8d6e8;line-height:1}
+.shop-search:focus-within{background:#253957;outline:2px solid #e7f5ff;outline-offset:2px}
+.shop-search input:not([hidden]){border:none;border-radius:0;min-width:0;outline:none;background:none;margin:0;padding:.79em 0;color:white}
+.shop-search input::placeholder{color:#ccd6e9}
+.provider,.shopback,.sourcebar button{padding:.8em 1.25em;background:#ffffff16;font-weight:500}
+.provider svg{width:1.15em;height:1.15em}
+.provider:hover,.sourcebar button:hover,.shopback:hover,.transfer button:hover{background:#ffffff32}
+.shelves{flex:1;min-height:0;overflow-y:auto;overflow-x:hidden;padding:.6em;margin:0 -.6em;scrollbar-width:none;scroll-padding:1em}
+.shopgrid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:1.85em 1.22em}
+.product{display:flex;align-items:flex-start;position:relative;flex-direction:column;justify-content:flex-start;gap:.22em;border-radius:.7em;text-align:left;min-width:0}
+.product:focus-visible,.pad .product:focus{outline:none}
+.poster{border-radius:.7em;aspect-ratio:.705;overflow:hidden;width:100%;background:linear-gradient(145deg,#35517d,#202a43);box-shadow:0 .65em 1.5em #0004;transition:.18s;flex:none}
+.poster img{width:100%;height:100%;object-fit:cover;display:block}
+.poster>div{display:flex;justify-content:center;flex-direction:column;gap:1.5em;text-align:center;align-items:center;padding:1em;height:100%}
+.poster>div svg{width:3em;height:3em;opacity:.6}
+.product:is(:focus,:hover) .poster{outline:2px solid white;outline-offset:3px;transform:translateY(-.16em);box-shadow:0 .4em 1.5em #4485ff44}
+.product strong{font-weight:500;width:100%;margin-top:.6em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.product small,.shopfoot,.shopnote,.destination{color:#b9c8e1;font-size:.84em}
+.owned{position:absolute;top:.55em;right:.55em;font-size:.78em;border-radius:2em;background:#091223db;padding:.33em .7em;gap:.35em}
+.owned svg{width:1.05em;height:1.05em}
+.shopfoot{justify-content:space-between;padding:1.15em 0;gap:1.6em}
+.shopfoot span{margin-right:auto}
+.shopfoot button:last-child{max-width:55%;overflow:hidden;white-space:nowrap}
+.loadmore{display:flex;margin:2em auto}
+.store-overlay{position:fixed;inset:0;display:grid;place-items:center;backdrop-filter:blur(22px);background:#010611ba;animation:appear .22s}
+.product-info{position:relative;width:min(65em,87vw);max-height:91vh;overflow:auto;display:grid;grid-template-columns:33% 1fr;gap:3.5em;align-items:center;padding:3em 3.7em 3em 3em;border-radius:1.6em;background:radial-gradient(ellipse at 5% 0%,#2a5685,#142640 50%,#0d1829);border:1px solid #ffffff24;box-shadow:0 2em 5em #0007;animation:slide .3s}
+.closeproduct{position:absolute;top:1.35em;right:1.35em;padding:.5em}
+.product-copy small{font-size:.77em;letter-spacing:.2em;font-weight:600;color:#9fc8ff}
+.product-copy h2{margin:.32em 0;font-size:2.45em;line-height:1.12;font-weight:500;letter-spacing:-.04em}
+.product-copy p{margin:.85em 0 1.55em}
+.buy{padding:.82em 2em;background:#fff;color:#101a2a;font-weight:600}
+.buy:hover{background:#d0e6ff}
+.store button:disabled{opacity:.56;cursor:default}
+.textbtn{font-size:.92em;padding:.9em 1em}
+.library-tag,.destination{gap:.6em;overflow-wrap:anywhere}
+.library-tag{color:#98efdc;margin-bottom:1.5em}
+.product-copy .shopnote{margin:1.5em 0 1em;max-width:34em}
+.sourcebar{position:fixed;top:0;left:0;right:0;height:72px;background:#111b2d;gap:14px;padding:0 24px;font-size:16px}
+.sourcebar span{color:#b4c6df;flex:1;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.sourcebar strong{max-width:26%;overflow:hidden;text-overflow:ellipsis}
+.sourcebar button{flex:none;padding:10px 15px}
+.edition-screen{position:fixed;inset:0;background:#040c1aeb;backdrop-filter:blur(28px);display:grid;place-items:center;animation:appear .2s}
+.edition-sheet{width:min(48em,90vw);padding:1.8em 2em 1em;background:linear-gradient(135deg,#233a56,#101827);border:1px solid #ffffff24;border-radius:1.4em}
+.edition-sheet .heading{margin:0}
+.edition-sheet p{font-size:.9em;margin:.45em 0 1em}
+.edition-list{max-height:55vh;overflow:auto;scroll-padding:5px;scrollbar-width:thin;padding:.4em}
+.edition{width:100%;padding:.85em 1em;gap:1em;border-radius:.8em;text-align:left}
+.edition span:first-of-type{flex:1}
+.edition small{display:block;opacity:.72;margin-top:.3em}
+.edition:is(:hover,:focus){background:#f3f8ff;color:#0b1424;outline:none}
+.transfer{position:absolute;right:3.5vw;bottom:5vh;width:min(25em,88vw);border:1px solid #ffffff39;background:#0e1a2ff5;padding:1.15em 1.35em;border-radius:1.1em;box-shadow:0 1em 4em #0008;animation:slide .2s}
+.transfer>div{gap:.7em}
+.transfer strong:first-of-type{flex:1}
+.transfer button{padding:.36em}
+.transfer span,.transfer small{display:block;font-size:.87em;color:#d5e2f5;margin-top:.7em;overflow-wrap:anywhere}
+.transfer small{color:#afc6e4}
+.transfer progress{width:100%;height:.6em;accent-color:#67c6ff;display:block;margin:1em 0 .65em}
+@media(max-aspect-ratio:4/3){.shopgrid{grid-template-columns:repeat(5,minmax(0,1fr))}.product-info{gap:2em;padding:2.5em}}
+@media(max-width:850px){.shopgrid{grid-template-columns:repeat(4,minmax(0,1fr))}.shopline h1{font-size:1.6em}.product-info{gap:1.6em;padding:2em}.product-copy h2{font-size:1.9em}.shop-search{width:32vw}}
+@media(max-width:640px){.shopgrid{grid-template-columns:repeat(3,minmax(0,1fr))}.shopline h1,.tools time{display:none}.shop-search{flex:1}.product-info{display:block}.product-info>.poster{max-width:26vw;margin:0 auto 1em}.tools{gap:.25em}nav{gap:.7em;font-size:1em}.shopfoot{gap:.6em}}
